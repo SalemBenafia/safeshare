@@ -14,11 +14,33 @@ Gemini Nano, running inside Chrome, finds and hides personal data on your device
 
 ## Screenshots
 
-> Placeholders: see [docs/screenshots/README.md](docs/screenshots/README.md) for what each image shows.
+All screenshots use the built-in samples; every name, number and address in them is invented.
 
-| Landing | Review | Consent | Result |
-|---|---|---|---|
-| ![Landing page](docs/screenshots/landing.png) | ![Review step with highlights](docs/screenshots/review.png) | ![Cloud consent dialog](docs/screenshots/consent.png) | ![Result with source badge and privacy report](docs/screenshots/result.png) |
+![Landing page: headline, 3-step diagram (on-device scan, masked text, cloud AI) and the device status card](docs/screenshots/landing.png)
+
+### Flow 1: short document, everything on-device (sample CV)
+
+| 1. Input | 2. Review |
+|---|---|
+| ![Input step with the sample CV and the green "Private AI is ready" card](docs/screenshots/cv-1-input.png) | ![Review step: 12 items found on-device, colour-coded highlights and the item list by type](docs/screenshots/cv-2-review.png) |
+| **3. Task** | **4. Result** |
+| ![Task step: Summarise selected, "Run on this device", route reason "Short task → on-device"](docs/screenshots/cv-3-task.png) | ![Result with the green On-device badge, real values restored locally, and a privacy report showing 0 characters sent to the cloud](docs/screenshots/cv-4-result-on-device.png) |
+
+### Flow 2: long document, masked text to the cloud (sample contract)
+
+| 1. Input | 2. Review |
+|---|---|
+| ![Input step with the 5,521-character sample contract](docs/screenshots/contract-1-input.png) | ![Review step: 21 items found, including dates, ID numbers and full addresses](docs/screenshots/contract-2-review.png) |
+| **3. Task** | **4. Consent** |
+| ![Task step: blue "Run in the cloud" button, route reason "Long document → cloud"](docs/screenshots/contract-3-task.png) | ![Consent dialog showing exactly the masked prompt that will be sent, its character count and "No personal items are included"](docs/screenshots/contract-4-consent.png) |
+| **5. Result** | |
+| ![Result with the blue Cloud badge, real names and dates restored on the device, and the privacy report](docs/screenshots/contract-5-result-cloud.png) | |
+
+### History and About
+
+| Optional history (masked text only) | About: what runs where |
+|---|---|
+| ![History page: stats line "2 tasks, 50% on-device", one cloud and one on-device record, masked document and answer](docs/screenshots/history.png) | ![About page: table of where each step runs, green for on-device and blue for cloud, and the privacy promises](docs/screenshots/about.png) |
 
 ## What it does
 
