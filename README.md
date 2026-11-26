@@ -9,7 +9,7 @@ Gemini Nano, running inside Chrome, finds and hides personal data on your device
 ![Firebase AI Logic](https://img.shields.io/badge/Firebase-AI%20Logic%20hybrid-orange)
 
 - **Live app:** https://safeshare-ee7d7.web.app
-- **Demo video:** [Watch the 3-minute demo](https://youtu.be/TODO) <!-- TODO: replace with the YouTube link -->
+- **Demo video:** [Watch the 3-minute demo](https://youtu.be/kqTBxsIUZrA) <!-- TODO: replace with the YouTube link -->
 - Built for the **#BuildHybridAI 2026** hackathon (Web / Chrome category).
 
 ## Screenshots
